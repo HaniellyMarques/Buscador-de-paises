@@ -1,0 +1,13 @@
+{
+  "name": "buscador-de-paises",
+  "version": "1.0.0",
+  "description": "Atividade prática - buscador de países em TypeScript",
+  "scripts": {
+    "build": "tsc",
+    "start": "live-server --port=8080"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "live-server": "^1.2.1"
+  }
+}
